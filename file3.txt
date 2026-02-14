@@ -1,1 +1,1 @@
-file3 - Initial content
+Second commit for file3

@@ -1,1 +1,2 @@
 Second commit for file2
+changes made for feature-2
